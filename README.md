@@ -31,18 +31,12 @@
 
 <h2 id="about-me">👨‍💻 About Me</h2>
 
-I'm **Sahal Fouz Kunhamed**, a Full-Stack Developer based in Kerala, India, with a passion for building modern web applications, designing backend systems, and integrating artificial intelligence into real-world products.
-
-I enjoy turning complex business requirements into simple, intuitive digital experiences.
+I'm **Sahal Fouz Kunhamed**, a Full-Stack Developer from Kerala, India, passionate about building modern web applications and AI-powered solutions.
 
 - 🎓 BCA Graduate from Kannur University.
-- 💼 Currently working on **Qbix LMS** and **GlobalPass International**.
-- 🧠 Exploring AI Engineering, RAG, LLMs and AI Agents.
-- ⚡ Interested in system design, backend architecture and performance optimization.
-- 🛠️ Building applications with React, Next.js, Node.js and Express.js.
-- 📸 Beyond coding, I enjoy photography, filmmaking and travelling.
-- 📍 Kannur, Kerala, India.
-- 📫 Reach me at **sahalfouzmv555@gmail.com**
+- 💻 Passionate about Full-Stack Development and Software Architecture.
+- 🧠 Interested in Artificial Intelligence, Automation and Emerging Technologies.
+- 📸 Beyond coding, I enjoy Photography, Filmmaking and Travelling.
 
 ---
 

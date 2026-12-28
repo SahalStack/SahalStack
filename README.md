@@ -29,17 +29,6 @@
 
 ---
 
-<h2 id="about-me">👨‍💻 About Me</h2>
-
-I'm **Sahal Fouz Kunhamed**, a Full-Stack Developer from Kerala, India, passionate about building modern web applications and AI-powered solutions.
-
-- 🎓 BCA Graduate from Kannur University.
-- 💻 Passionate about Full-Stack Development and Software Architecture.
-- 🧠 Interested in Artificial Intelligence, Automation and Emerging Technologies.
-- 📸 Beyond coding, I enjoy Photography, Filmmaking and Travelling.
-
----
-
 <h2 id="tech-stack">🛠️ Tech Stack</h2>
 
 <div align="center">

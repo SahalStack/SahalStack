@@ -153,10 +153,6 @@ I enjoy turning complex business requirements into simple, intuitive digital exp
 
 ### Let's build something meaningful.
 
-I'm open to development opportunities, collaborations and interesting conversations about technology.
-
-<br/>
-
 <a href="https://www.linkedin.com/in/sahalfouz/">
   <img src="https://img.shields.io/badge/Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
@@ -164,9 +160,5 @@ I'm open to development opportunities, collaborations and interesting conversati
 <br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=SahalStack&style=flat-square&color=00B4D8&label=PROFILE+VIEWS" alt="Profile Views" />
-
-<br/><br/>
-
-**Learn. Build. Improve. Repeat.**
 
 </div>
